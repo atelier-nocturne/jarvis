@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd"><plist version="1.0"><dict>
+<key>CFBundleIdentifier</key><string>local.max.jarvis</string><key>CFBundleName</key><string>Jarvis</string><key>CFBundleExecutable</key><string>jarvis</string><key>CFBundlePackageType</key><string>APPL</string><key>CFBundleShortVersionString</key><string>1.0</string><key>CFBundleIconFile</key><string>i</string><key>LSUIElement</key><true/><key>LSMinimumSystemVersion</key><string>14.0</string><key>NSHighResolutionCapable</key><true/>
+<key>NSAppTransportSecurity</key><dict><key>NSAllowsLocalNetworking</key><true/></dict>
+<key>NSAppleEventsUsageDescription</key><string>Pour lire et préparer tes mails dans Mail, lancer ta musique dans Spotify, et gérer les onglets de ton navigateur.</string>
+<key>NSMicrophoneUsageDescription</key><string>Pour entendre « Jarvis ». Rien n’est enregistré, et rien ne quitte ton Mac avant ce mot.</string>
+<key>NSSpeechRecognitionUsageDescription</key><string>Pour comprendre ta voix directement sur ton Mac, sans internet.</string></dict></plist>

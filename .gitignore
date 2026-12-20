@@ -1,0 +1,10 @@
+node_modules
+*.app
+voix/env
+voix/hf
+voix/py
+voix/uv
+voix/cache
+data
+*.log
+voix/outil
